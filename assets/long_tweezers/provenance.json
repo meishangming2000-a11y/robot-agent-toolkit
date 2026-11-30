@@ -1,0 +1,73 @@
+{
+  "variant": "long200_reargrip_spring4_v2",
+  "sources": [
+    {
+      "path": "engineering-source/0/functional.usda",
+      "sha256": "b274c4d2b01a87504a63bbb60d00ec643be99474f0c24c609052f2ea5aefef3e"
+    },
+    {
+      "path": "engineering-source/1/functional_spec.json",
+      "sha256": "c8a0887d6cdb9ae7071415b08e19278e3128e7c830a15f8e4ce151a9cbab8381"
+    },
+    {
+      "path": "engineering-source/2/scene.usda",
+      "sha256": "b60f16ac8781f5af7334b9bf42716604f1e8dcd6453084f9ee12626a0e6199ec"
+    },
+    {
+      "path": "engineering-source/3/tool_handle_variant.json",
+      "sha256": "1a7b3210d958f6f90bd0a330ef1ba753f22c23231758b9091110422bfbcb0876"
+    },
+    {
+      "path": "engineering-source/4/body_task_init.py",
+      "sha256": "0434bb698948ffc2ecb3ab84469e0ff26225bf220a49308c4838ebac8c4d666c"
+    },
+    {
+      "path": "engineering-source/5/independent_audit.json",
+      "sha256": "5bdc87f413951922372c8c9a4f9e8c865eb746ab82f8716b6b8d724a7fce8f9a"
+    },
+    {
+      "path": "engineering-source/6/initialization.json",
+      "sha256": "9927065eb1ca7cd4e345b22359e227fded0202a61f3b1446c9b3900905e97642"
+    },
+    {
+      "path": "engineering-source/7/trajectory.jsonl.gz",
+      "sha256": "c6f1775a417d858c4b9ee70a2b1a91d080c6624e53c45ea35b26daa18ef64378"
+    }
+  ],
+  "source_controller_origin": "B197 replay prefix plus local public geometry; no fresh model actor",
+  "original_artifact_contains_pregrasp": true,
+  "new_tool_acquisition": "free tool on rack; no initial hand-tool contacts",
+  "coordinate_remap": "Canonical Panda workspace. Tool local x -> world z, local y -> world -x, local z -> world -y. Object long axis vertical; tip closing horizontal. Target fixed under perturbation.",
+  "spring_conversion": {
+    "source_stiffness_usd": 0.006981316953897476,
+    "candidate_stiffness_nm_rad": 0.4,
+    "formula": "USD angular coefficient * 180/pi; 4x functional_spec .1 Nm/rad",
+    "damping_nm_s_rad": 0.0008,
+    "physical_cross_engine_equivalence": "unverified"
+  },
+  "fixtures": "Narrow solid support and ordinary 60x60x20mm tray with four walls. No split rails. Source cradle is reoriented/simplified, not an exact USD scene conversion.",
+  "joint_collision_filtering": {
+    "source_hinge_collisionEnabled_authored": false,
+    "schema_default": false,
+    "reference": "https://openusd.org/release/api/class_usd_physics_joint.html",
+    "implementation": "MuJoCo adjacent-body filtering; no forced leaf collision pairs"
+  },
+  "grasp_retarget": {
+    "source_timestamps_s": [
+      6.0,
+      38.7
+    ],
+    "thumb_fit": "Least-squares match of proximal, hub, middle and distal body origins plus one distal-axis point in palm coordinates, original MuJoCo hand joint limits retained. Scratch FK only, no simulation object state writes.",
+    "aggregate_thumb_point_residual_m": {
+      "open": 0.0004285912252620951,
+      "closed": 0.0006548947096546645
+    },
+    "details": "source_thumb_retarget.json"
+  },
+  "backend_approximations": {
+    "hinge_armature_kg_m2": 1e-06,
+    "metal_contact_time_constant_s": 0.004,
+    "hinge_limit_time_constant_s": 0.004,
+    "physical_response_equivalent_to_old_physx": "unverified"
+  }
+}

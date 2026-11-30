@@ -1,0 +1,17 @@
+{
+  "model_sample": "fixed_nominal_017 after decision10, scratch FK only",
+  "target_geom_center_tool_m": [
+    0.0,
+    0.05,
+    0.0175
+  ],
+  "thumb_targets": {
+    "rh_THJ5": -0.04884221516124766,
+    "rh_THJ4": 0.5219507847429475,
+    "rh_THJ3": 0.025838033616961485,
+    "rh_THJ2": 0.26534826057971267,
+    "rh_THJ1": 1.226071339377011
+  },
+  "residual_m": 5.476190555964637e-07,
+  "mesh_leaf_distance_m": -0.0035226829769709543
+}

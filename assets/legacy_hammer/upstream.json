@@ -1,0 +1,29 @@
+{
+  "imported_before_local_adaptation": {
+    "dexhand_agent/runtime.py": {
+      "source_project": "dexhand-agent",
+      "sha256": "007aaed069c58fe408ff7f481978b53caf9576012ed8353c63d0056be106d0cb"
+    },
+    "dexhand_agent/hammer_egg.py": {
+      "source_project": "dexhand-agent",
+      "sha256": "0e569517fb10309f980c1e922c6a44bd9e80f05e51f01851779039c31508d9cc"
+    },
+    "dexhand_agent/hammer_egg_runtime.py": {
+      "source_project": "dexhand-agent",
+      "sha256": "fef61e538a696ff0515912e907c906a9f201507f92c5fd7ff13c3920af62bd90"
+    },
+    "dexhand_agent/hammer_egg_evaluate.py": {
+      "source_project": "dexhand-agent",
+      "sha256": "9671ba97cff7d9ae1970f1c7af1512ffa742561eecab40119e65135f37951438"
+    },
+    "dexhand_agent/hammer_egg_teacher.py": {
+      "source_project": "dexhand-agent",
+      "sha256": "fe68a075eaf9111d824d67a7433954581aca2235f3cc9931ecea27913f57d4ac"
+    },
+    "dexhand_agent/vla_data.py": {
+      "source_project": "dexhand-agent",
+      "sha256": "f14d68989893cdeb06ca93913a22eaef2064db497ef081f3f178724baaa10694"
+    }
+  },
+  "old_research_code_modified": false
+}

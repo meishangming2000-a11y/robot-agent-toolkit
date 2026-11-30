@@ -1,0 +1,74 @@
+{
+  "source_bundles": [
+    {
+      "path": "engineering-source/bundle0/build.py",
+      "sha256": "098315e4a2245a35824dd5a27e4d2c2cdee93a59cbb0306dc79ac40b9514fd0e",
+      "source_excerpt_lines_254_257": [
+        "    top = center[2]-.028",
+        "    box(stage,FIXTURE,[.048,.048,top-TABLE_TOP],[*center[:2],(top+TABLE_TOP)/2],(.18,.37,.55))",
+        "    body=rigid(stage,WRENCH,PICKUP,dict(mass_kg=MASS,center_of_mass_m=[0,-.025,0],",
+        "               diagonal_inertia_kg_m2=[.00085,.00008,.00091]))"
+      ]
+    },
+    {
+      "path": "engineering-source/bundle1/build.py",
+      "sha256": "098315e4a2245a35824dd5a27e4d2c2cdee93a59cbb0306dc79ac40b9514fd0e",
+      "source_excerpt_lines_254_257": [
+        "    top = center[2]-.028",
+        "    box(stage,FIXTURE,[.048,.048,top-TABLE_TOP],[*center[:2],(top+TABLE_TOP)/2],(.18,.37,.55))",
+        "    body=rigid(stage,WRENCH,PICKUP,dict(mass_kg=MASS,center_of_mass_m=[0,-.025,0],",
+        "               diagonal_inertia_kg_m2=[.00085,.00008,.00091]))"
+      ]
+    }
+  ],
+  "wrench": {
+    "mass_kg": 0.252,
+    "com_native_m": [
+      0,
+      -0.025,
+      0
+    ],
+    "inertia_native_diag_kg_m2": [
+      0.00085,
+      8e-05,
+      0.00091
+    ],
+    "inertia_local_diag_kg_m2": [
+      8e-05,
+      0.00085,
+      0.00091
+    ]
+  },
+  "nut": {
+    "mass_kg": 0.075,
+    "across_flats_m": 0.0228,
+    "height_m": 0.012,
+    "inertia_diag_kg_m2": [
+      4e-05,
+      4e-05,
+      8e-05
+    ]
+  },
+  "fixture": {
+    "xy_full_size_m": [
+      0.048,
+      0.048
+    ],
+    "top_below_nut_center_m": 0.028
+  },
+  "material": {
+    "source_static_friction": 0.85,
+    "source_dynamic_friction": 0.65,
+    "mujoco_single_coulomb_metal_mu": 0.65,
+    "limitation": "MuJoCo single Coulomb coefficient cannot express separate static and dynamic coefficients. Vendor robot hand parameters remain unchanged."
+  },
+  "passive_brake": {
+    "cap_nm": 0.003,
+    "damping_nm_per_degree_s": 0.0001,
+    "torque_law": "-clip(degrees(angular_velocity_rad_s)*.0001,-.003,.003)"
+  },
+  "historical_successes": [
+    "080_b_learning20_g04_b_candidate",
+    "084_b_learning20_g05_b_anchor"
+  ]
+}

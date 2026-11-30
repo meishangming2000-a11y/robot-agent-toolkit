@@ -1,0 +1,106 @@
+{
+  "source_index": "https://ycb-benchmarks.s3.amazonaws.com/index.html",
+  "license": "CC BY 4.0",
+  "source_code_license": "MIT",
+  "mass_and_dimensions_source": "https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+  "table": "Table2",
+  "pdf_page_1based": 8,
+  "downloaded_archives": {
+    "031_spoon": {
+      "bytes": 4515365,
+      "sha256": "cb1b73e9fcd2d40076ac051d954c2979fc7dedc988a7ff3434159d7db93b2de8",
+      "source_url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/031_spoon_google_16k.tgz"
+    },
+    "033_spatula": {
+      "bytes": 5372446,
+      "sha256": "0e1e538e1d27c3fbb911841c4696cf6044f9f7f55925499fd0371b5d5b1a1344",
+      "source_url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/033_spatula_google_16k.tgz"
+    },
+    "030_fork": {
+      "bytes": 4361138,
+      "sha256": "6e0ccafeaeb7c1ca112b3b523e9050a9aa22e98a35845ad0964b6ea42f6505a4",
+      "source_url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/030_fork_google_16k.tgz"
+    },
+    "025_mug": {
+      "bytes": 7658239,
+      "sha256": "4b640afc1baaa940b66948d1e59426d8da2c5a16558c7c7a118bbe28d0737de5",
+      "source_url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/025_mug_google_16k.tgz"
+    },
+    "040_large_marker": {
+      "bytes": 4902250,
+      "sha256": "393d956da5f6cfe50614829faf4755bdb786c7db95abc1488f3b60505b1e2740",
+      "source_url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/040_large_marker_google_16k.tgz"
+    }
+  },
+  "units_note": "Native coordinates preserved. Meters is an interpretation consistent with physical lengths; published dimensions differ in detail and scans are not dimensionally calibrated.",
+  "published_dimensions_m": {
+    "031_spoon": [
+      0.014,
+      0.02,
+      0.195
+    ],
+    "033_spatula": [
+      0.035,
+      0.083,
+      0.35
+    ],
+    "030_fork": [
+      0.014,
+      0.02,
+      0.198
+    ],
+    "025_mug": [
+      0.08,
+      0.082
+    ],
+    "040_large_marker": [
+      0.018,
+      0.121
+    ]
+  },
+  "length_comparison": {
+    "031_spoon": {
+      "scan_m": 0.19563279783982548,
+      "public_m": 0.195,
+      "scan_to_public_ratio": 1.0032451171273102,
+      "note": "mug compares nativeZ height; tools compare vertexPCA longest extent; no rescaling"
+    },
+    "033_spatula": {
+      "scan_m": 0.31130041961037325,
+      "public_m": 0.35,
+      "scan_to_public_ratio": 0.8894297703153522,
+      "note": "mug compares nativeZ height; tools compare vertexPCA longest extent; no rescaling"
+    },
+    "030_fork": {
+      "scan_m": 0.19761824180530366,
+      "public_m": 0.198,
+      "scan_to_public_ratio": 0.9980719283096143,
+      "note": "mug compares nativeZ height; tools compare vertexPCA longest extent; no rescaling"
+    },
+    "025_mug": {
+      "scan_m": 0.08130299916956574,
+      "public_m": 0.082,
+      "scan_to_public_ratio": 0.9914999898727529,
+      "note": "mug compares nativeZ height; tools compare vertexPCA longest extent; no rescaling"
+    },
+    "040_large_marker": {
+      "scan_m": 0.12091363556555015,
+      "public_m": 0.121,
+      "scan_to_public_ratio": 0.9992862443433898,
+      "note": "mug compares nativeZ height; tools compare vertexPCA longest extent; no rescaling"
+    }
+  },
+  "physical_parameters": "Only mass values are public; COM, inertia, friction and contact material are assumptions, not measured from scans.",
+  "original_geometry_policy": "No welding, remeshing, extrusion, decimation, scaling or geometry repair; visual OBJ and collision source PLY official pair agree within8.3nm nearest-vertex tolerance.",
+  "coacd_source": "https://github.com/SarahWeiii/CoACD",
+  "processing_parameters": {
+    "coacd": "1.0.14",
+    "threshold_m": 0.001,
+    "real_metric": true,
+    "preprocess_mode": "off",
+    "extrude": false,
+    "decimate": false,
+    "seed": 20261125
+  },
+  "local_compute_cancelled": true
+}

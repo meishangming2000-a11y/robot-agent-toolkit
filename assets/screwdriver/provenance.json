@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "source_policy": "source-only reads; no private rig/USD copied or executed",
+  "specification": {
+    "mass_kg": 0.097,
+    "handle_radius_m": 0.011,
+    "handle_length_m": 0.09,
+    "shaft_radius_m": 0.003,
+    "shaft_length_m": 0.09,
+    "blade_size_m": [
+      0.006,
+      0.01,
+      0.0015
+    ],
+    "tip_local_m": [
+      0.0,
+      0.145,
+      0.0
+    ],
+    "brake_torque_nm": 0.003,
+    "rotor_mass_kg": 0.075,
+    "rotor_inertia_kg_m2": [
+      4e-05,
+      4e-05,
+      8e-05
+    ],
+    "model": "slotted passive rotor, no threads or axial travel"
+  },
+  "center_of_mass_m": [
+    0.0,
+    0.031237113402061856,
+    0.0
+  ],
+  "diagonal_inertia_kg_m2": [
+    0.0002645647963917526,
+    4.0765e-06,
+    0.0002645647963917526
+  ],
+  "sources": [
+    {
+      "path": "engineering-source/0/build.py",
+      "bytes": 14166,
+      "sha256": "8f5255e37cc1d3583e23335ff29842c87687646d8c17e8620cab7bf837c8a25f"
+    },
+    {
+      "path": "engineering-source/1/raised.py",
+      "bytes": 9792,
+      "sha256": "4b35c8a4fff6e74a1a5d1bceeb456150d226af2725b43abc23cfa7e0d3f06c34"
+    },
+    {
+      "path": "engineering-source/2/worker.py",
+      "bytes": 17409,
+      "sha256": "b7c82c21f365eb54bf7c05d11077533b43c5c8de3c304098d590c104a031983a"
+    },
+    {
+      "path": "engineering-source/3/analyze.py",
+      "bytes": 4472,
+      "sha256": "96c5dbc623f798fa5381442f171e113ec1176e4395851773aed8998c071a947d"
+    },
+    {
+      "path": "engineering-source/4/preflight.json",
+      "bytes": 10585,
+      "sha256": "44514f25cdedc25a7fa1dcd265d8214b404222075f4b9a1832578df0c40be95a"
+    },
+    {
+      "path": "engineering-source/5/physical_configuration.json",
+      "bytes": 1223,
+      "sha256": "1f77e45f372db6dd52e87eeca5406dc9a1ce8caba50583b8ef79a9c49bc09cfa"
+    },
+    {
+      "path": "engineering-source/6/screwdriver.json",
+      "bytes": 40183,
+      "sha256": "22ed37b26246b3d6f2bb7d17a19ea4cd980811b9287d7199e876615ee5353992"
+    }
+  ],
+  "original_result": {
+    "full_task": "0/13",
+    "best_contact_qualified_net_deg": 23.351,
+    "best_loaded_peak_deg": 35.123,
+    "best_unsupported_grip_span_s": 21.754
+  },
+  "public_robot_boundary": "31 named robot joints, 27 actuators; rh_*J0 is tendon sum J2+J1, never an old passive-J0 rename",
+  "brake_port": "MuJoCo hinge frictionloss 0.003 N m, measured deceleration; original saturated velocity damping differs at low velocity",
+  "contact_port": "Tool/rotor geom Coulomb sliding coefficient0.5 matches source dynamic declaration. Unchanged public hand/rack default1 and MuJoCo maximum mixing give hand/tool and rack/tool contacts coefficient1; no separate static0.7 scalar or identical PhysX contact claim.",
+  "workspace_port": "Panda work fixture pose selected during calibration; tool geometry/mass/inertia and task thresholds retained",
+  "status": "V3_CPU_FIXED20_NOMINAL_AND6_OF6_PHYSICAL_PASS; root visual/image/online validation separate",
+  "qualification": {
+    "final_candidate_version": 3,
+    "nominal": "runs/migration/screwdriver/041_v3_fixed20_nominal",
+    "frozen_manifest": "runs/migration/screwdriver/frozen_candidate_v3.json",
+    "report": "runs/migration/screwdriver/candidate_v3_summary.json",
+    "history": [
+      {
+        "candidate": 1,
+        "successes": 4,
+        "denominator": 6
+      },
+      {
+        "candidate": 2,
+        "successes": 4,
+        "denominator": 6
+      },
+      {
+        "candidate": 3,
+        "successes": 6,
+        "denominator": 6
+      }
+    ],
+    "interpretation": "developmental qualification after diagnostics on these offsets; all failed sets retained, no unseen reliability claim"
+  }
+}

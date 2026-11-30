@@ -1,0 +1,347 @@
+{
+  "source_index": "https://ycb-benchmarks.s3.amazonaws.com/index.html",
+  "license": "CC BY 4.0",
+  "attribution": "YCB Object and Model Set; Berk Calli, Arjun Singh, Aaron Walsman, Siddhartha Srinivasa, Pieter Abbeel, Aaron Dollar",
+  "schema_version": 2,
+  "manifest_kind": "source_catalog",
+  "default_cache_manifest": "runs/public_scan_assets/manifest.json",
+  "geometry_policy": "Official native geometry retained. No scaling, repair, welding, thickening, extrusion or generative replacement. OBJ UV seams and PLY topology represent the same surface.",
+  "qualification_levels": {
+    "source_inspected": "Archive and native scans inspected; not sufficient for simulation use.",
+    "simulation_ready": "Generated cache manifest has validated convex pieces and static feature checks; scene/contact validation is separate.",
+    "physically_calibrated": "Requires independent scale, COM, inertia and material measurements; false for all current assets."
+  },
+  "assets": {
+    "031_spoon": {
+      "object_id": "031_spoon",
+      "source_url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/031_spoon_google_16k.tgz",
+      "license": "CC BY 4.0",
+      "mass_kg": 0.03,
+      "mass_provenance": {
+        "kind": "published_YCB_object_mass",
+        "source_url": "https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "table": "Table 2",
+        "pdf_page_1based": 8,
+        "measured_for_this_scan": false
+      },
+      "physical_assumptions": {
+        "com": "not measured; runtime must state approximation",
+        "inertia": "not measured; runtime must state approximation",
+        "friction": "not measured; runtime must state chosen coefficient",
+        "rigidity": "rigid-body approximation"
+      },
+      "archive_sha256": "cb1b73e9fcd2d40076ac051d954c2979fc7dedc988a7ff3434159d7db93b2de8",
+      "archive_bytes": 4515365,
+      "source_units": "m",
+      "native_bbox_min_m": [
+        -0.12011300027370453,
+        -0.04651400074362755,
+        -0.0006130000110715628
+      ],
+      "native_bbox_max_m": [
+        0.0658470019698143,
+        0.03641499951481819,
+        0.02027899958193302
+      ],
+      "source_file_sha256s": {
+        "nontextured.ply": "de368e08928fb91362e4c34d1b2d9711cda73e16cb63be6179fdb0d9c38d2c8c",
+        "texture_map.png": "119f29b0ea54b7e8d2d865a1c4f7d16954efdcd60c5ca2b58604e90abdb46c8b",
+        "textured.dae": "bb723746a4c16c5e4fbf9a4dc5791b727fe63fd22d2a3b32323bb81cd35f2c1b",
+        "textured.mtl": "a779e1d8a29bdbc18ee724b7faa2e1e53591cbc2ee451ff38c64df7222c3f31e",
+        "textured.obj": "f3b80c26f481418cc78ca1684dcb5006395a94f8c7fcada5681c17a968f84b1f"
+      },
+      "source_topology": {
+        "vertices": 8180,
+        "triangles": 16384,
+        "watertight": true,
+        "winding_consistent": true,
+        "euler_number": -12,
+        "connected_components": 1,
+        "signed_volume_m3": 2.4321012267636983e-05,
+        "surface_area_m2": 0.010468958422805003
+      },
+      "published_dimensions_m": [
+        0.014,
+        0.02,
+        0.195
+      ],
+      "dimension_crosscheck": {
+        "scan_length_or_height_m": 0.19563279783982548,
+        "published_length_or_height_m": 0.195,
+        "ratio": 1.0032451171273102,
+        "relative_discrepancy": 0.0032451171273102375,
+        "within_2_percent_reference": true,
+        "si_calibrated": false,
+        "status": "reference_length_consistent_not_calibrated"
+      },
+      "qualification_level": "source_inspected",
+      "simulation_ready": false,
+      "physically_calibrated": false
+    },
+    "033_spatula": {
+      "object_id": "033_spatula",
+      "source_url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/033_spatula_google_16k.tgz",
+      "license": "CC BY 4.0",
+      "mass_kg": 0.0515,
+      "mass_provenance": {
+        "kind": "published_YCB_object_mass",
+        "source_url": "https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "table": "Table 2",
+        "pdf_page_1based": 8,
+        "measured_for_this_scan": false
+      },
+      "physical_assumptions": {
+        "com": "not measured; runtime must state approximation",
+        "inertia": "not measured; runtime must state approximation",
+        "friction": "not measured; runtime must state chosen coefficient",
+        "rigidity": "rigid-body approximation"
+      },
+      "archive_sha256": "0e1e538e1d27c3fbb911841c4696cf6044f9f7f55925499fd0371b5d5b1a1344",
+      "archive_bytes": 5372446,
+      "source_units": "m",
+      "native_bbox_min_m": [
+        -0.17993900179862976,
+        -0.15931999683380127,
+        -0.0006880000000819564
+      ],
+      "native_bbox_max_m": [
+        0.1255829930305481,
+        -0.03472600132226944,
+        0.03224499896168709
+      ],
+      "source_file_sha256s": {
+        "nontextured.ply": "df42c495cfcfef3ad68ee7ff04f4302b6677bb920352b71e5f46157283add6c5",
+        "texture_map.png": "118d5aa0c705aa1c67beab3d13580738b669fd356db1734a2e4a3ee065150b65",
+        "textured.dae": "9cf466ed25c767d1ba155377ebddc756226e18333c105247c92004a5a65e7040",
+        "textured.mtl": "a779e1d8a29bdbc18ee724b7faa2e1e53591cbc2ee451ff38c64df7222c3f31e",
+        "textured.obj": "f2492bad2bff049f8f6cb153d9621f80c43d66b46992f293930449ce3bb9abf1"
+      },
+      "source_topology": {
+        "vertices": 8192,
+        "triangles": 16384,
+        "watertight": true,
+        "winding_consistent": true,
+        "euler_number": 0,
+        "connected_components": 1,
+        "signed_volume_m3": 6.713356307582275e-05,
+        "surface_area_m2": 0.028919106791044043
+      },
+      "published_dimensions_m": [
+        0.035,
+        0.083,
+        0.35
+      ],
+      "dimension_crosscheck": {
+        "scan_length_or_height_m": 0.31130041961037325,
+        "published_length_or_height_m": 0.35,
+        "ratio": 0.8894297703153522,
+        "relative_discrepancy": 0.1105702296846478,
+        "within_2_percent_reference": false,
+        "si_calibrated": false,
+        "status": "native_meter_interpretation_unverified"
+      },
+      "qualification_level": "source_inspected",
+      "simulation_ready": false,
+      "physically_calibrated": false,
+      "qualification_flags": [
+        "Native scan longest extent311.3mm versus public350mm:11.1percent discrepancy. Real scale calibration has not passed."
+      ]
+    },
+    "030_fork": {
+      "object_id": "030_fork",
+      "source_url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/030_fork_google_16k.tgz",
+      "license": "CC BY 4.0",
+      "mass_kg": 0.034,
+      "mass_provenance": {
+        "kind": "published_YCB_object_mass",
+        "source_url": "https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "table": "Table 2",
+        "pdf_page_1based": 8,
+        "measured_for_this_scan": false
+      },
+      "physical_assumptions": {
+        "com": "not measured; runtime must state approximation",
+        "inertia": "not measured; runtime must state approximation",
+        "friction": "not measured; runtime must state chosen coefficient",
+        "rigidity": "rigid-body approximation"
+      },
+      "archive_sha256": "6e0ccafeaeb7c1ca112b3b523e9050a9aa22e98a35845ad0964b6ea42f6505a4",
+      "archive_bytes": 4361138,
+      "source_units": "m",
+      "native_bbox_min_m": [
+        -0.12418799847364426,
+        -0.03584999963641167,
+        -0.0008999999845400453
+      ],
+      "native_bbox_max_m": [
+        0.07336799800395966,
+        -0.008740000426769257,
+        0.01498399954289198
+      ],
+      "source_file_sha256s": {
+        "nontextured.ply": "93a4157ba2986dd68642170218ba3fb08ab36628f2af68261c9bf1e0ec4fc150",
+        "texture_map.png": "a1fa4f1f826b102b0335f04279e6c9ec53273b2d0ff4fcc048e8b685d95a3d05",
+        "textured.dae": "5b6645ee9cf074ffa2b6dfede88e03bcaf246821c8396a1b8ab03f35994110ec",
+        "textured.mtl": "a779e1d8a29bdbc18ee724b7faa2e1e53591cbc2ee451ff38c64df7222c3f31e",
+        "textured.obj": "a90b5d64e51cf3fb8203004a15c0a3e6cd25566875ecad8fb60cbab4dc6c6d01"
+      },
+      "source_topology": {
+        "vertices": 8172,
+        "triangles": 16384,
+        "watertight": true,
+        "winding_consistent": true,
+        "euler_number": -20,
+        "connected_components": 1,
+        "signed_volume_m3": 1.9601593289520933e-05,
+        "surface_area_m2": 0.008590296904474583
+      },
+      "published_dimensions_m": [
+        0.014,
+        0.02,
+        0.198
+      ],
+      "dimension_crosscheck": {
+        "scan_length_or_height_m": 0.19761824180530366,
+        "published_length_or_height_m": 0.198,
+        "ratio": 0.9980719283096143,
+        "relative_discrepancy": 0.0019280716903856687,
+        "within_2_percent_reference": true,
+        "si_calibrated": false,
+        "status": "reference_length_consistent_not_calibrated"
+      },
+      "qualification_level": "source_inspected",
+      "simulation_ready": false,
+      "physically_calibrated": false
+    },
+    "025_mug": {
+      "object_id": "025_mug",
+      "source_url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/025_mug_google_16k.tgz",
+      "license": "CC BY 4.0",
+      "mass_kg": 0.118,
+      "mass_provenance": {
+        "kind": "published_YCB_object_mass",
+        "source_url": "https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "table": "Table 2",
+        "pdf_page_1based": 8,
+        "measured_for_this_scan": false
+      },
+      "physical_assumptions": {
+        "com": "not measured; runtime must state approximation",
+        "inertia": "not measured; runtime must state approximation",
+        "friction": "not measured; runtime must state chosen coefficient",
+        "rigidity": "rigid-body approximation"
+      },
+      "archive_sha256": "4b640afc1baaa940b66948d1e59426d8da2c5a16558c7c7a118bbe28d0737de5",
+      "archive_bytes": 7658239,
+      "source_units": "m",
+      "native_bbox_min_m": [
+        -0.06734900176525116,
+        -0.029225999489426613,
+        -0.0005319999763742089
+      ],
+      "native_bbox_max_m": [
+        0.04963500052690506,
+        0.06390500068664551,
+        0.08077099919319153
+      ],
+      "source_file_sha256s": {
+        "nontextured.ply": "54d3d9ac42fe488888c62cc4469e6dfe0be5a4867a20b0090e378f2adb2141c6",
+        "texture_map.png": "1131a0ee591d59e0a77e55ff9d72aeac07af76a0f9ed09cbd01489498649ef1f",
+        "textured.dae": "c5e287b1846583800ff467399476f2c79d657eb5cbfa97007a2cdfd7be876262",
+        "textured.mtl": "a779e1d8a29bdbc18ee724b7faa2e1e53591cbc2ee451ff38c64df7222c3f31e",
+        "textured.obj": "2d40b407e9e97402de788bebaa703ff03d682da95318db5ff9bfa1aa083b3a57"
+      },
+      "source_topology": {
+        "vertices": 8188,
+        "triangles": 16384,
+        "watertight": true,
+        "winding_consistent": true,
+        "euler_number": -4,
+        "connected_components": 1,
+        "signed_volume_m3": 0.00013812094890324866,
+        "surface_area_m2": 0.055556936471069886
+      },
+      "published_dimensions_m": [
+        0.08,
+        0.082
+      ],
+      "dimension_crosscheck": {
+        "scan_length_or_height_m": 0.08130299916956574,
+        "published_length_or_height_m": 0.082,
+        "ratio": 0.9914999898727529,
+        "relative_discrepancy": 0.008500010127247104,
+        "within_2_percent_reference": true,
+        "si_calibrated": false,
+        "status": "reference_length_consistent_not_calibrated"
+      },
+      "qualification_level": "source_inspected",
+      "simulation_ready": false,
+      "physically_calibrated": false
+    },
+    "040_large_marker": {
+      "object_id": "040_large_marker",
+      "source_url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/040_large_marker_google_16k.tgz",
+      "license": "CC BY 4.0",
+      "mass_kg": 0.0158,
+      "mass_provenance": {
+        "kind": "published_YCB_object_mass",
+        "source_url": "https://www.eng.yale.edu/grablab/pubs/Calli_RAM2015.pdf",
+        "table": "Table 2",
+        "pdf_page_1based": 8,
+        "measured_for_this_scan": false
+      },
+      "physical_assumptions": {
+        "com": "not measured; runtime must state approximation",
+        "inertia": "not measured; runtime must state approximation",
+        "friction": "not measured; runtime must state chosen coefficient",
+        "rigidity": "rigid-body approximation"
+      },
+      "archive_sha256": "393d956da5f6cfe50614829faf4755bdb786c7db95abc1488f3b60505b1e2740",
+      "archive_bytes": 4902250,
+      "source_units": "m",
+      "native_bbox_min_m": [
+        -0.04620100185275078,
+        -0.0655670017004013,
+        -0.0002730000123847276
+      ],
+      "native_bbox_max_m": [
+        -0.025179000571370125,
+        0.0554019995033741,
+        0.01862199977040291
+      ],
+      "source_file_sha256s": {
+        "nontextured.ply": "e15b5295876d232ff11360d96b6a1f729cfd167592883eef4b9a83e0163f71eb",
+        "texture_map.png": "beff8661ad871417c5beb6623a99fcf4d9b8646657e1267b3ce8d06ad72fb6cf",
+        "textured.dae": "547fb6963e1d0bdee44424a549cd68941705a615758b4102ca819c7e53bc7a8c",
+        "textured.mtl": "a779e1d8a29bdbc18ee724b7faa2e1e53591cbc2ee451ff38c64df7222c3f31e",
+        "textured.obj": "7297294d2f21a60bf358024fab89eddcfc489301a363490b11b92563b7eaf037"
+      },
+      "source_topology": {
+        "vertices": 8192,
+        "triangles": 16384,
+        "watertight": true,
+        "winding_consistent": true,
+        "euler_number": 0,
+        "connected_components": 1,
+        "signed_volume_m3": 2.7399944877990333e-05,
+        "surface_area_m2": 0.007323436311288469
+      },
+      "published_dimensions_m": [
+        0.018,
+        0.121
+      ],
+      "dimension_crosscheck": {
+        "scan_length_or_height_m": 0.12091363556555015,
+        "published_length_or_height_m": 0.121,
+        "ratio": 0.9992862443433898,
+        "relative_discrepancy": 0.0007137556566102488,
+        "within_2_percent_reference": true,
+        "si_calibrated": false,
+        "status": "reference_length_consistent_not_calibrated"
+      },
+      "qualification_level": "source_inspected",
+      "simulation_ready": false,
+      "physically_calibrated": false
+    }
+  }
+}

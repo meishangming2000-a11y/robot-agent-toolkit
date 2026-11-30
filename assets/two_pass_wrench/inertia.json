@@ -1,0 +1,72 @@
+{
+  "method": "MuJoCo convex mesh volume integration, common density scaled to 252g; parallel-axis shift to source declared COM",
+  "mujoco_version": "3.5.0",
+  "collision_sha256": "01109f7ea97562771262c84aa8978dfb2cca17334e38767ba4acfc93e3bf66c9",
+  "volume_m3": 3.6164053116119116e-05,
+  "common_density_kg_m3": 6968.245489266745,
+  "mass_kg": 0.252,
+  "uniform_volume_com_local_m": [
+    0.09979812852623719,
+    -0.00043296619412977493,
+    -0.0004044337797511295
+  ],
+  "source_declared_com_local_m": [
+    0.1,
+    0.0015,
+    0.0
+  ],
+  "tensor_at_uniform_com_kg_m2": [
+    [
+      4.378533943364825e-05,
+      1.849248367059587e-05,
+      5.8345142274885515e-06
+    ],
+    [
+      1.8492483670595872e-05,
+      0.000728687705381161,
+      -2.4577201941737615e-07
+    ],
+    [
+      5.834514227488552e-06,
+      -2.4577201941737625e-07,
+      0.0007693891644593328
+    ]
+  ],
+  "tensor_at_declared_com_kg_m2": [
+    [
+      4.476812053109104e-05,
+      1.8394150565541514e-05,
+      5.813940029412779e-06
+    ],
+    [
+      1.8394150565541518e-05,
+      0.00072873919371224,
+      -4.427747390711874e-07
+    ],
+    [
+      5.81394002941278e-06,
+      -4.427747390711875e-07,
+      0.0007703409962800239
+    ]
+  ],
+  "mjcf_fullinertia_kg_m2": [
+    4.476812053109104e-05,
+    0.00072873919371224,
+    0.0007703409962800239,
+    1.8394150565541514e-05,
+    5.813940029412779e-06,
+    -4.427747390711874e-07
+  ],
+  "source_declared_native_inertia_diag_kg_m2": [
+    0.00085,
+    8e-05,
+    0.00091
+  ],
+  "source_declared_local_inertia_diag_kg_m2": [
+    8e-05,
+    0.00085,
+    0.00091
+  ],
+  "used_by_runtime": false,
+  "limitation": "Diagnostic calculated estimate only; runtime uses exact source-declared inertia from both historical build.py bundles, not this estimate. Convex-piece overlaps count once per collider."
+}

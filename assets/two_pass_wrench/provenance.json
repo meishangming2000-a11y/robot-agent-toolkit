@@ -1,0 +1,58 @@
+{
+  "source": "engineering-source/YCB042/normalized.usda",
+  "source_sha256": "311e67363478a9df453b32ac00fc8d8727a3e2ac3f2c976073c3209e44684631",
+  "source_units": "m",
+  "mass_kg": 0.252,
+  "mass_basis": "YCB nominal; not weighed",
+  "source_license_declaration": "YCB Google scan, CC BY 4.0",
+  "source_url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/042_adjustable_wrench_google_16k.tgz",
+  "collision_method": "Original shadow_wrench_v1/build.py wrench_parts and clip_hull, five convex point sets",
+  "build_source_sha256": "098315e4a2245a35824dd5a27e4d2c2cdee93a59cbb0306dc79ac40b9514fd0e",
+  "native_to_local_rotation": [
+    [
+      0,
+      -1,
+      0
+    ],
+    [
+      1,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      1
+    ]
+  ],
+  "native_handle_origin_m": [
+    -0.0015,
+    0.075,
+    0.0
+  ],
+  "native_jaw_normal": [
+    0.9396926207859084,
+    0.3420201433256687,
+    0.0
+  ],
+  "native_opening_direction": [
+    0.3420201433256687,
+    -0.9396926207859084,
+    0.0
+  ],
+  "native_jaw_planes_m": [
+    -0.03695,
+    -0.0134
+  ],
+  "native_jaw_center_m": [
+    0.004288356899315702,
+    -0.08516965419152583,
+    0.0
+  ],
+  "scan_vertices": 10676,
+  "scan_triangles": 16384,
+  "outputs": {
+    "collision.json": "01109f7ea97562771262c84aa8978dfb2cca17334e38767ba4acfc93e3bf66c9",
+    "scan.obj": "0c02743b4282aa0ae16c7bbcb28643fb34e43baa0c1cbe228403c690d841c220"
+  }
+}

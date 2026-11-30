@@ -1,0 +1,866 @@
+{
+  "schema": "YCB044_RAW_REBUILD_RECIPE_V1",
+  "recipe_version": 1,
+  "source": {
+    "url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/044_flat_screwdriver_google_16k.tgz",
+    "archive_bytes": 5147902,
+    "archive_sha256": "145589358015d641b1b0998dd8685dc01ed1b6a40535dd18f2063df84f69af91"
+  },
+  "packages": {
+    "numpy": "2.2.4",
+    "trimesh": "5.1.1",
+    "scipy": "1.16.3",
+    "coacd": "1.0.14"
+  },
+  "study_assets_sha256": "152936b376cde50f5cc1e1fce0ca911809571b99c970668489663fb1b134fd27",
+  "coacd_parameters": {
+    "threshold": 0.001,
+    "real_metric": true,
+    "preprocess_mode": "off",
+    "resolution": 2000,
+    "mcts_nodes": 10,
+    "mcts_iterations": 60,
+    "mcts_max_depth": 3,
+    "pca": false,
+    "merge": true,
+    "decimate": false,
+    "extrude": false,
+    "seed": 20261125
+  },
+  "threads": {
+    "OMP_NUM_THREADS": "2",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "NUMEXPR_NUM_THREADS": "1"
+  },
+  "historical_recipe_sha256": {
+    "runs/real_tool_followup_20261126/remote_setup/prepare_screwdriver_raw.py": "79f949eb47fe08843dad5862e9592210e582ad29ea21bd5a81649df073c243c2",
+    "runs/real_tool_followup_20261126/remote_setup/decompose_screwdriver.py": "15c17bf707457d6903592cd003c9a1703994794a658cc16b0ac66bdd98909a87",
+    "runs/real_tool_followup_20261126/engineering/measure_scan_profile.py": "c1e3aa099d26e2aa77b042a0a796b3258bfc77bb25368f74b6e5d2a547951145",
+    "runs/real_tool_followup_20261126/engineering/finish_scan_profile.py": "c5558ed258b355e3b314c4d78e02d0f9737ef388179495b93c46b8b909dd178b"
+  },
+  "reference_original_profile_sha256": "44b889c5b8e60b71d5a9e11d5842ec5d6158255fa56453a870344d291f3a5408",
+  "reference_portable_profile_sha256": "b8b13d6f974005d8c9398c96bdd1e57c02c5aa5f0ede26b33b050b3183a450f1",
+  "reference_profile": {
+    "schema": "YCB044_SCREWDRIVER_PROFILE_V1",
+    "profile_status": "COLLISION_BOUND_FEATURE_MEASURED_COMPILED_AND_TASK_UNVERIFIED",
+    "source": {
+      "asset_id": "044_flat_screwdriver",
+      "url": "https://ycb-benchmarks.s3.amazonaws.com/data/google/044_flat_screwdriver_google_16k.tgz",
+      "archive_sha256": "145589358015d641b1b0998dd8685dc01ed1b6a40535dd18f2063df84f69af91",
+      "units": "m"
+    },
+    "visual_obj": {
+      "path": "source/visual.obj",
+      "sha256": "fb7c48e65cad5c8d4a93405c0d16ea4386026d8fc51e0c082a2de9941f6549e3"
+    },
+    "texture": {
+      "path": "source/texture.png",
+      "sha256": "c2d2e71467606b9fbad43ebe3574c4df5006fd8eaee23639113dfd023409440a"
+    },
+    "native_ply": {
+      "path": "source/native.ply",
+      "sha256": "b225bec27c96286a140826c02dee384a2c42a5f8482b7ed484cc16c932f690e1"
+    },
+    "parts": [
+      {
+        "path": "parts/part_000.obj",
+        "sha256": "f35fc5e3ce75913e64caef5e4a85f552ef05d034e2a99afd98ae8c3e2554f3c7",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_001.obj",
+        "sha256": "bb380353b3aa565daacbdbe52f3106df417e509a8348d420f03d223408757789",
+        "role": "blade"
+      },
+      {
+        "path": "parts/part_002.obj",
+        "sha256": "f3cf606078a58b0f49e6dbaf22c592fa8a35e79ed0e72ab43aa4c93dcb7051d4",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_003.obj",
+        "sha256": "9d2de91fa2996342d5217a62f6c1335a0250385dd4d20c659dd613bb8baa2ddd",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_004.obj",
+        "sha256": "b336c8fb00cf41c481e97fe3e7f0e74add6d91c855e9071f32d7c2713c9849b8",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_005.obj",
+        "sha256": "8aac352ce68adf87ccb042c139a8e52f072781791b58465e762b35902059f373",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_006.obj",
+        "sha256": "db2fb07b4ee9b5807d8b8ae193382b7dba7587ddf0350a7a2123b46213d14c55",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_007.obj",
+        "sha256": "6abb2a0bc9b685af18f7cde4429d7c498b921e9b5ed9a8f6379f181231c8603c",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_008.obj",
+        "sha256": "3243d9775733f79e29182056b132496c937a36012c39d73689299ea70ad6873d",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_009.obj",
+        "sha256": "11cf4a950aac134eb2f0784c5f63ac5c41f5efee78980385510b2ff5ddc90234",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_010.obj",
+        "sha256": "45e22af328f74bbe0a7f6540f6f1b7365fa9597cfd93577f6acbe28f72ab9d64",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_011.obj",
+        "sha256": "3178f3e8e686edeb9442575601b27d541a1daaf7713ac03a51863982d2375d3f",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_012.obj",
+        "sha256": "a0fc7d5b013dfd75f1e2147a7b5e6f09c4015e8c67487f10760082efbf2220e6",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_013.obj",
+        "sha256": "7142c9253199e000f35faa5c6bb1f4ec212009d7c1ad1ffac516e8f7c99c7eb0",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_014.obj",
+        "sha256": "c12233568c396545c0cc3dc0b5f13fb4ca14a1e63c8002dbbbd82b48ad8652d8",
+        "role": "shaft"
+      },
+      {
+        "path": "parts/part_015.obj",
+        "sha256": "e0cb0f9032f308f01ada8bc86bfbc1e469c81bdcdc03c3d484d36eaa063151ae",
+        "role": "shaft"
+      },
+      {
+        "path": "parts/part_016.obj",
+        "sha256": "db8c47d72e97a857765feca772cbbdfa0bfe7e4fca28bc55b15f9ca1dcc430b5",
+        "role": "shaft"
+      },
+      {
+        "path": "parts/part_017.obj",
+        "sha256": "d332851571016ba3758405d118c173c6ffcf5d3c50d2eabfc99ef4ecebb1a170",
+        "role": "shaft"
+      },
+      {
+        "path": "parts/part_018.obj",
+        "sha256": "78ac19996e2c97dea533f668af07659438e72542641b784858c985d5fa708069",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_019.obj",
+        "sha256": "f2274a968f5f957d4c46b943f97abe1c577e57c0c24b5d3954a9745c2dd9f9fc",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_020.obj",
+        "sha256": "d3c0ecb2ac2f61950478bae0513f7aa398c8139d867cdf7a9b86dbafe02f67e8",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_021.obj",
+        "sha256": "5bbcad2f4931850f66d41f58c65ffc4cd7dd6611592083fe001f2d35a22a2126",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_022.obj",
+        "sha256": "67ff74da05e8259f8416b7a495f8b98866c38f2ebc1b0020ca9010fa061576bc",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_023.obj",
+        "sha256": "6b370c3d28643242c0c642e26a91255f0679f82f5a2fd8e7545e80010b15034f",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_024.obj",
+        "sha256": "e45df5f488e1ba3cf63cd5ef26035257e37b717497c9a11efcec53aac7299b3c",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_025.obj",
+        "sha256": "40644cf71608978a4ea580091bd6e32492cad43fa61d6eb062598fbb9cac743e",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_026.obj",
+        "sha256": "fa763978d90293060105052ba5ee80701deb54baad4ea21f7e9fbf9f7d848fd4",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_027.obj",
+        "sha256": "31ff2895c562e7c398171cde9fa0516562d3199474332ace81fac0c636cca08b",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_028.obj",
+        "sha256": "32e3c4b2eed70ef62115fc9e0658d8fd04b96c4356b706f9693604b3f17a6856",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_029.obj",
+        "sha256": "615da930263e1fecacc778228e208cbc3c2143714abfe68eddd08f9ba3c45df6",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_030.obj",
+        "sha256": "e9ea2688b03c9f344cbcdaa4b2070186e6a241dec886d505191adbe997190b14",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_031.obj",
+        "sha256": "1ccb35c453c558b05c3688af332644a34b6a2882d2f29f665da7f555438252d6",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_032.obj",
+        "sha256": "2bec0a72df8a6253f842afb154ec0cb96e08c04b8c701dd8b685587408c0d011",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_033.obj",
+        "sha256": "c92ea776ae7010eb4fa0b4916f7d3e224083df1737d069b053e487f144da957a",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_034.obj",
+        "sha256": "f1b42911f83e128d1b3438b4ca592d573dfdd1ed6cbced8744ee7d641e1459f2",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_035.obj",
+        "sha256": "c9cfdbf3eb0bd5c379672c7143be675bea29f230eecfdeb6390e4462f8dd9f45",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_036.obj",
+        "sha256": "7ab4c8c9dc56facf6597ecee8f33e868b4e6feb8041404eb37e40f259de3ce8d",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_037.obj",
+        "sha256": "f09dc5bc9385103079fe6b214944ba063a74d68258d9046276ef707c32f3dc65",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_038.obj",
+        "sha256": "be684e84fb4913ee0a902850bb944551e5b4c7e15a32ad93825dd76610ea0fa2",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_039.obj",
+        "sha256": "9c3e644e69285ac541ce997afa727425d1f916b6b2205e03c834c0e1fd15ddad",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_040.obj",
+        "sha256": "71ad0be143ecf717ebf4b83b19129f7f7f59a2c3d8073eb51dffb6733a403cc7",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_041.obj",
+        "sha256": "3dd5c29dc884be437cd782adb9468a4e53b4e4739a640edaf9ba6c64eb16a881",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_042.obj",
+        "sha256": "a9888d55a97ebd322d98f9b9c544d462b38300dd566f3cb64fc2409d8fa9b207",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_043.obj",
+        "sha256": "4665d1f2b5a32f99be84a4c9a19ef8418ffb4ed7454bb7750a54794a03e6de1a",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_044.obj",
+        "sha256": "0e8879e0fd84825cbca523d5b50f423bda49ca850e5d50d494c0fbe8a8ce19d9",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_045.obj",
+        "sha256": "f0039384658268c853d4f43fd8379d3439ff1bde68b3bfb77dc056b54b95156e",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_046.obj",
+        "sha256": "e3514ae444b829fa1377b81c6027875b8d787fc9c54bc1333b64d2682a92be9d",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_047.obj",
+        "sha256": "7471e0710617cd9b55bd54f7e45e486917900aaa40b2aa30ab12a9478b4dce46",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_048.obj",
+        "sha256": "5469f11ac6151ebf15d55c76896bbc104e10bb75b1d458386168edecadfbffd9",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_049.obj",
+        "sha256": "2f5a8d99d1324a6b5e8166957a6ccfb8fd62f4660e4e8095e7b9ba14f386e90a",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_050.obj",
+        "sha256": "7621cd3c4bfd47902f36b0bf23349f83c671199a455f8ebd41bea245504a88d5",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_051.obj",
+        "sha256": "d8ef226c2fa4ae66fafc3a5aa884ad897612d347224cd26f18cac9b2dd196b38",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_052.obj",
+        "sha256": "6825530fede3dac40b58bcc6cd4638e05ba8c303b525f4004bbfbeec0508d3f8",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_053.obj",
+        "sha256": "8a1b8e4b5f164f635f54985178467e715db8239b4aa3baecc4b662265ce0905a",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_054.obj",
+        "sha256": "77f28b7ebb2e7336f289ab1856f7087681e9a94a8d16e45b5efdfcbce5638e92",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_055.obj",
+        "sha256": "b77f70b17399c42d33900698b1fc71e902d03bcf18567968991a22cd961a4142",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_056.obj",
+        "sha256": "b3a7bd225e8d5f8b8b001fc1dca16a6121fdeb96a4517271004951145acb0b2d",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_057.obj",
+        "sha256": "06491d40bd5d6c15be062d619d80d275978f35925339d64304008014ccf76ee0",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_058.obj",
+        "sha256": "b93419050ae071704ca9e94e1149929d1700e0fe1e59fd970b52478446fd8aa5",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_059.obj",
+        "sha256": "7d1919595c8d6de131a5575317ed007162d55a0e6649e06eb0dfe18ba02a23a7",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_060.obj",
+        "sha256": "47a405824ea71626b43209b63e871be2c72236c07b69ffeff949768d71751f3a",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_061.obj",
+        "sha256": "6844333ff30bf6544578323ea2f9ff7d4e7271422fa02b8f23164adc5e59b1c4",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_062.obj",
+        "sha256": "3ea457a214cdea0b7fd2ed6aeb6328887ada13556220e6d7603e7c927ae30f65",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_063.obj",
+        "sha256": "7dd441e4ea3457b52dfe161c2c509d544f868fc9f120b80c3beada18e61b1938",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_064.obj",
+        "sha256": "51261004c02d7c8ca08c4adf741f0b35c6beeba99312450bee2a2a417fd4e3f4",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_065.obj",
+        "sha256": "ebc2c16faf42a05ccf7e21f8e6aab3ad19178a624b17b2dc8e48b8a5badff6a0",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_066.obj",
+        "sha256": "90a6d51538389af21642184d327d7ccb6fc4f344cdb97056683784fb81750c78",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_067.obj",
+        "sha256": "629a09252d9d780e95e444ecb106692e297032221dd2e87ce0b05373b9f46422",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_068.obj",
+        "sha256": "f4c0cd4dd242da5536e4f81363a5e17eac533b956f90fb9b518bb79e7737cab6",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_069.obj",
+        "sha256": "f02e904a7a88118ab66ba9d09fdf1136549c434265cffcca2e770f7b3136e0e4",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_070.obj",
+        "sha256": "f777525fcadbed1d477ccf1f8e678f3c8132704baa33e367105ba85760d0b23e",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_071.obj",
+        "sha256": "63b4c9a2987743597c707126642840ec13ad744212f9e2ed454587604002f0bc",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_072.obj",
+        "sha256": "4f2965e2fe97aabc6121076ab8cf96a6de115b8f172b36449e9cb225edb2d9f8",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_073.obj",
+        "sha256": "3e60d123bfd8ab6b18ba66bc16136c30728ee5bd1e25ccbac7d559a509793829",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_074.obj",
+        "sha256": "6ed7014f56fd91e04a0f6d3133f5d05a265e784852b68cf53448d005087a1685",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_075.obj",
+        "sha256": "3c19802b129fae2c54b5346d61df8ddac0b0a9e11098b9a5ab602b2e32377dc6",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_076.obj",
+        "sha256": "64e8468923b6aefc3858b122cbf105bd3a6fc71a16d8fc07b47bab8281ca191b",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_077.obj",
+        "sha256": "edf815330a9bf4dbcff6a2f29cf03f9d910a20bdf4b488eca42e1c0211149dd1",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_078.obj",
+        "sha256": "376ac5b6dc2cd7c4539970e5f48debae73889358c35c7be501d2a05123513a7c",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_079.obj",
+        "sha256": "79ea5ecb4c29368a1e07aea218636975c71e6f562578ea50230e1d0f789b89e1",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_080.obj",
+        "sha256": "779fc5d778e1a3a7fcdf93b1a7bab54d97ec4fa8b93af4de4d331d6f341f52d9",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_081.obj",
+        "sha256": "a875de6f9935fa7eb387de19d71ac328932402e1f50dde705b9ef7bbd1b18111",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_082.obj",
+        "sha256": "14aac4dec8c7a4ac5e588da012233b69bb000a03b6e54afa3bb073ce502eda6f",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_083.obj",
+        "sha256": "e81ede7c5666966aa975790511f017c1d0a0210aa9577743d2ab8334467ed3e7",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_084.obj",
+        "sha256": "0d5eb81d7ca25d0013ad08b4073624fd33460ef8c1635d91735e01be4b4e5512",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_085.obj",
+        "sha256": "2c9ab9a3656b0125c4c152fbaedda6459fa88d0fe45a8f80108c0c43a67b034d",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_086.obj",
+        "sha256": "c39f328faa712acbab937de151abc4dede593a762e99ca43db214a8bc3b90e07",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_087.obj",
+        "sha256": "e7d053c76b5373ee159dc3f976de4bc07a380c08524b0ad41b5e3e891ba992a8",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_088.obj",
+        "sha256": "05d86c6e28ff03a383a16042aff07fe28ebcb71d5df833ba2e9e72e1f92a5ede",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_089.obj",
+        "sha256": "c57954a5327e52c9ddbb3cb546aa5bdf59c802a49e58886c2410c2baaad0bf3a",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_090.obj",
+        "sha256": "873cad8e7029c611ee4b0b739e27386eeb1e0273486cc4baead427de86712c17",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_091.obj",
+        "sha256": "bf88f039137f71966d111b910f374cec64bf9df8e248e9f6a7a9ab4b0b756b1e",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_092.obj",
+        "sha256": "7340e8eb6dcc6667beec2d4ddd649c8f70550664c07bc178bc2c84ff7b726f19",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_093.obj",
+        "sha256": "3be792945e9135cb1777a147a2323276f3d27d3d4ff3c3586db66251a7858029",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_094.obj",
+        "sha256": "8b21daeec805834666062e492ba6ab1873f0dde8f9618c83f5a1e850e1287d60",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_095.obj",
+        "sha256": "02858c2cf98c3b563f2ae686890f6bb850c2448bcb25475464cc0bb6bc7e6813",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_096.obj",
+        "sha256": "abce1f00af508ad03258b2da93d720ef9e517038c4622b9134ed2f44b73e7e96",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_097.obj",
+        "sha256": "41ee95f287cbd44353b81937bec54777897bdfa093aac8b0418e3e5f1eff31ef",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_098.obj",
+        "sha256": "4812ef9e57003522fd66a91e4e6d19ca5fefef51fb458a363a580ee927c0681e",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_099.obj",
+        "sha256": "dc1453a0e5fc406bf07edbde2e0ec13ae7f2a7872d2a8ee78ded9b2ea1e08b61",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_100.obj",
+        "sha256": "4bd020ac9363370009a70469695f26286e67cd8d5f9f95171976e7285c5d43f0",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_101.obj",
+        "sha256": "5afc2eda03d85100d9c785e9d3fc939f0b9bfd873453027546a756b563c1ec2c",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_102.obj",
+        "sha256": "37e6439f42fbd85ee145fa96b416317a987e47007720137a3d341963b646d9bc",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_103.obj",
+        "sha256": "db682df3009d0a06ef8248ba60c0884f84f8e4943410c9acfa1e26954e7096f3",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_104.obj",
+        "sha256": "58ecaf4b472b091ca3caed372f3d1a3aa6afd960128c6e82aad6460ac9785959",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_105.obj",
+        "sha256": "0549d223b2320f3fbc4f65212d15e6a74cc4a4b8d709eee00f3e22a9c21d5135",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_106.obj",
+        "sha256": "c6dbf713cd5837752ab02de755b6d4aa8a159446d53165abeeccb1dd814a517c",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_107.obj",
+        "sha256": "9bc22dad87a3b32ce12dcce6045eff1a2448167d8b39b19f153a7e05f1c7833e",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_108.obj",
+        "sha256": "f79588d53b0423a504e79217a268de7d52e090f81c7d77e5b94dc4b9dfa8e95f",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_109.obj",
+        "sha256": "9641e3feb9f198aeafdcb371567de56452309f737b5d9e42b14c516d17179e6f",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_110.obj",
+        "sha256": "76b08d93393246c51fde43a98a3dad814ac44aabb607af3ec1768cd9fc07c5ee",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_111.obj",
+        "sha256": "a7e04b44ab47ef2b8ac36bb77f2572774a1c376638dd6a33292d5bbc5b501771",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_112.obj",
+        "sha256": "621e62e52bc871c2cbfdc25634d87d045026be3b52fc26366980d4cbc19803ac",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_113.obj",
+        "sha256": "862a9b3ba086448a7354a839d07c4cd3992945ef8bd5d35e93b2756760840d9a",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_114.obj",
+        "sha256": "ffdf131fafe8d5eb600d5c04c1c45846b105c141ea7e22c5f5f6149be85ef584",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_115.obj",
+        "sha256": "dd2fd960e179bd57121533ad48507a00237a7b6bbd39c586a1d9c442d3853467",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_116.obj",
+        "sha256": "6af92f369c5de0945ae348da0d41bb9a1fe906efc206c34d02b719a41f1b27e4",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_117.obj",
+        "sha256": "b4d4bae89f95d22b0a7911c714f61908fcc9a6596ad04aa873bbe9544736a30f",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_118.obj",
+        "sha256": "0572087b562da1661cb5a9a2018f04ca319895fa9f3e27785ba58c5eea457a25",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_119.obj",
+        "sha256": "366e0e94dfa1b212fa18093aa713f7ccf8c1f037860ed48ea9c1a93bf9c987ab",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_120.obj",
+        "sha256": "2025a6ae94ed9f8d58a0525dc2f0e602b5ef95ffff40d221f282abd9caf21bbb",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_121.obj",
+        "sha256": "3e8440aa37af52e0184ee7951d61bfd21cd0b790d77b2c8d0b5b4edb2d14fe38",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_122.obj",
+        "sha256": "c5d653c376541d04b8f29ce18e6d3a4c2cd575138e724848dffa5b35337111c2",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_123.obj",
+        "sha256": "63c6abe173711e05fa7ad1515385b79c26d70e526fa4aa44d647d63f2fda1ed3",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_124.obj",
+        "sha256": "e4263f9d8a1bf87d802ecbc6f85d8480e5fd16ca7ed816e5aba830e088b3770e",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_125.obj",
+        "sha256": "faa0efc1580548c3f817a3b8263b25c3185b78a3c0f7eb6120455949edadea2f",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_126.obj",
+        "sha256": "737a9200fda8aa3294592e11461b8bc5f6be7b22433d5d16e11076ced2082b93",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_127.obj",
+        "sha256": "3356da5f6e2ffc5fc0944b243ef73335615f4889aab023b50e42eaa24076fcc1",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_128.obj",
+        "sha256": "a6551bb89ab492d044e7d30601d39a899245d7b33d6f9c18e2fed72b943ff721",
+        "role": "handle"
+      },
+      {
+        "path": "parts/part_129.obj",
+        "sha256": "3551afec57b5cc034fd48ed9c4ba530993e986feb4bef89bb2ef7c24da25e630",
+        "role": "handle"
+      }
+    ],
+    "native_to_tool": {
+      "rotation": [
+        [
+          0.6757129673502575,
+          0.713564840695164,
+          0.18503298051535405
+        ],
+        [
+          -0.72102693857783,
+          0.691994994465759,
+          -0.035539857616718934
+        ],
+        [
+          -0.15340188916630815,
+          -0.10939902082751818,
+          0.9820894636651938
+        ]
+      ],
+      "origin_m": [
+        0.0220778944711505,
+        -0.021191993355505506,
+        0.015983692388420418
+      ]
+    },
+    "tip_local_m": [
+      9.829754889370199e-05,
+      0.15807720900896716,
+      -0.000340618929036754
+    ],
+    "blade_bounds_local_m": {
+      "min": [
+        -0.004179452573135333,
+        0.14607720900896712,
+        -0.0017908221870846569
+      ],
+      "max": [
+        0.004473560015867284,
+        0.15807720900896716,
+        0.0014800432558699382
+      ]
+    },
+    "handle_bounds_local_m": {
+      "min": [
+        -0.017300719104280594,
+        -0.058077209008967054,
+        -0.017000126496038034
+      ],
+      "max": [
+        0.01700560677935722,
+        0.058064714153665625,
+        0.0176770786085606
+      ]
+    },
+    "mass_kg": 0.0984,
+    "com_local_m": [
+      -0.000266359361954763,
+      -0.0018838617766341501,
+      0.00018171704241278332
+    ],
+    "fullinertia_kg_m2": [
+      0.0001349692373038501,
+      1.0988039156784944e-05,
+      0.00013498308495357093,
+      -1.829987894367798e-07,
+      1.3603738665982047e-08,
+      3.952231441072505e-07
+    ],
+    "friction": [
+      0.5,
+      0.005,
+      0.0001
+    ],
+    "physically_calibrated": false,
+    "assumptions": {
+      "com_inertia_basis": "Analytic signed-tetrahedron integration of the closed native triangle surface; UNIFORM solid density scaled to published mass, not measured heterogeneous screwdriver inertia",
+      "friction_basis": "Unmeasured assumed MuJoCo task Coulomb coefficients inherited from procedural engineering port"
+    },
+    "pickup_position_m": [
+      0.53,
+      -0.13,
+      0.245
+    ],
+    "pickup_yaw_deg": -90,
+    "rack_geoms": [
+      {
+        "pos_m": [
+          -3.5778081208550716e-05,
+          0.08807720900896715,
+          -0.0542750994662006
+        ],
+        "half_size_m": [
+          0.0052319487248764646,
+          0.0015,
+          0.05072490053379938
+        ]
+      },
+      {
+        "pos_m": [
+          -0.00015464226055019945,
+          -0.043077209008967055,
+          -0.061136981415895665
+        ],
+        "half_size_m": [
+          0.019146076843730396,
+          0.0015,
+          0.04386301858410432
+        ]
+      }
+    ],
+    "reference": {
+      "grasp_offset_m": [
+        0.04,
+        0.05,
+        0.07
+      ],
+      "closure_targets": {}
+    },
+    "collision_feature_evidence": "collision_feature_measurement01.json"
+  },
+  "demonstration_fixture": {
+    "version": "upright_open_cradle_matched_slot_v3_axial_side_extract_reclose01_rank1",
+    "pickup_origin_m": [
+      0.5,
+      -0.13,
+      0.4
+    ],
+    "rotor_floor_m": [
+      0.35,
+      -0.28,
+      0.36
+    ],
+    "slot_gap_m": 0.0038,
+    "slot_wall_height_m": 0.009,
+    "rotor_mass_kg": 0.075,
+    "brake_torque_nm": 0.003,
+    "physically_calibrated": false,
+    "note": "Runtime engineered fixture overrides legacy rack suggestions; source-profile rebuild does not edit runtime."
+  },
+  "measurement_metadata_binding": {
+    "revision": 2,
+    "numeric_serialization": ".12g",
+    "canonical_source": "Pinned reference decimal metadata",
+    "requirements": [
+      "Exact 130 ordered OBJ hashes and roles",
+      "Exact nonnumeric metadata",
+      "Every numeric field has identical existing runtime XML serialization"
+    ],
+    "native_float_bitidentity_claim": false
+  }
+}
