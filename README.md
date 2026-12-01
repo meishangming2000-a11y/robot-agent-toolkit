@@ -1,10 +1,14 @@
 # Robot Agent Toolkit
 
-Let a coding agent operate a simulated robot arm and dexterous hand, use tools, and save replayable demonstrations.
+**English** · [简体中文](README.zh-CN.md)
 
-Built with MuJoCo, a Panda arm and Shadow Hand. Start with a built-in demo, let your agent choose actions, or collect images and controls for a data workflow.
+**Give your AI a hand.**
 
-[Quickstart](#quickstart) · [Agent guide](docs/agent-guide.md) · [Data guide](docs/demonstrations.md) · [中文](README.zh-CN.md)
+From a task prompt to tool-use demonstrations you can watch, replay, and inspect.
+
+Run the built-in demos or let your coding agent take control in MuJoCo, with a Panda arm and Shadow Hand. Save the images, state, actions, and measured results along the way.
+
+[Quickstart](#quickstart) · [Agent guide](docs/agent-guide.md) · [Data guide](docs/demonstrations.md)
 
 [![Checks](https://github.com/meishangming2000-a11y/robot-agent-toolkit/actions/workflows/checks.yml/badge.svg)](https://github.com/meishangming2000-a11y/robot-agent-toolkit/actions/workflows/checks.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)

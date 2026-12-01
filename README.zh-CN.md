@@ -1,10 +1,14 @@
 # Robot Agent Toolkit
 
-让编程助手操作仿真机械臂和灵巧手，使用工具完成任务，并生成可回放的操作示范。
+[English](README.md) · **简体中文**
 
-项目基于 MuJoCo、Panda 机械臂和 Shadow Hand。你可以先运行内置演示，再让 agent 根据观测选择动作，也可以采集图像和控制记录，用于自己的数据流程。
+**让你的 AI，动手。**
 
-[快速开始](#快速开始) · [Agent 操作指南](docs/agent-guide.zh-CN.md) · [数据采集指南](docs/demonstrations.zh-CN.md) · [English](README.md)
+从一句任务描述，到一段看得见、能回放、可检查的工具操作示范。
+
+运行内置演示，或让编程助手在仿真中操作 Panda 机械臂和 Shadow Hand。基于 MuJoCo，留下图像、状态、动作和实测结果，让每一步都有记录。
+
+[快速开始](#快速开始) · [Agent 操作指南](docs/agent-guide.zh-CN.md) · [数据采集指南](docs/demonstrations.zh-CN.md)
 
 [![检查状态](https://github.com/meishangming2000-a11y/robot-agent-toolkit/actions/workflows/checks.yml/badge.svg)](https://github.com/meishangming2000-a11y/robot-agent-toolkit/actions/workflows/checks.yml)
 [![许可证：MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
