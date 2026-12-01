@@ -1,5 +1,8 @@
 # Contributing
 
+For a first look at the project, follow the [demo walkthrough](docs/getting-started.md).
+The [documentation index](docs/index.md) links task, data and agent guides.
+
 Use Python 3.12, install the project, and fetch the pinned public robot assets:
 
 ```sh

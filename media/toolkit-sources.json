@@ -24,5 +24,19 @@
       "controller_origin": "Spring forceps: reference, working-end closeup"
     }
   ],
-  "scope": "Different controller conditions are labelled. Reference success is not online-agent success or cross-tool learning. Spring-forceps placement includes lower-tip support after transport."
+  "scope": "Different controller conditions are labelled. Reference success is not online-agent success or cross-tool learning. Spring-forceps placement includes lower-tip support after transport.",
+  "homepage_image": {
+    "file": "media/wrench-reference.png",
+    "sha256": "c4441884da18584b13bce6f97d814ac2aaaca6f1fc34bac2b88bb1596ed96119",
+    "bytes": 76371,
+    "size": [
+      640,
+      480
+    ],
+    "source_frame": "runs/kit-suite-v1/wrench_turn/steps/016/front.png",
+    "same_frame_sha256_as": "frames[1].sha256",
+    "controller_origin": "Socket wrench: engineering reference",
+    "pixel_edits": false,
+    "description": "Original frame used in the already-published montage, copied byte-for-byte for the homepage."
+  }
 }
