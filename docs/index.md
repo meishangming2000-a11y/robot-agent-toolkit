@@ -4,14 +4,14 @@
 
 Choose the guide that matches what you want to do.
 
-| Your goal | Start here | What you will get |
-| --- | --- | --- |
-| See the robot use a tool | [First run](getting-started.md) | A local demo, video and HTML report |
-| Let a coding agent choose actions | [Agent walkthrough](agent-guide.md) | Recorded observations, decisions and task results |
-| Collect image/state/action data | [Data guide](demonstrations.md) | A recorded episode, manifest and replay check |
-| Run several collection attempts | [Bounded batches](demonstrations.md#collect-a-bounded-batch) | An index containing every attempt and its result |
-| Understand physical checks | [Checking a run](validation.md) | The appropriate checker and task contract |
-| Add or change a task | [Contributing](../CONTRIBUTING.md) | Setup, tests and the task components to provide |
+| Your goal and guide | What you will get |
+| --- | --- |
+| [Run your first demo](getting-started.md) | A local demo, video and HTML report |
+| [Let a coding agent operate](agent-guide.md) | Recorded observations, decisions and task results |
+| [Collect image/state/action data](demonstrations.md) | A recorded episode, manifest and replay check |
+| [Collect a bounded batch](demonstrations.md#collect-a-bounded-batch) | An index containing every attempt and its result |
+| [Check a run](validation.md) | The appropriate checker and task contract |
+| [Add or change a task](../CONTRIBUTING.md) | Setup, tests and the task components to provide |
 
 ## Tool tasks
 

@@ -66,12 +66,12 @@ The [data guide](docs/demonstrations.md) also covers bounded batches, saved file
 
 ## Explore the tasks
 
-| Tool | Example operations | Guide |
-| --- | --- | --- |
-| Hammer | Press a button; strike an egg | [Hammer tasks](docs/index.md#hammer) |
-| Screwdriver | Turn a slotted rotor and withdraw | [Screwdriver](docs/screwdriver.md) |
-| Tweezers | Pick up, transfer and release a small object | [Tweezers tasks](docs/index.md#tweezers) |
-| Wrench | Turn a nut; re-engage for a second turn | [Wrench tasks](docs/index.md#wrench) |
+| Tool and guide | Example operations |
+| --- | --- |
+| [Hammer](docs/index.md#hammer) | Press a button; strike an egg |
+| [Screwdriver](docs/screwdriver.md) | Turn a slotted rotor and withdraw |
+| [Tweezers](docs/index.md#tweezers) | Pick up, transfer and release a small object |
+| [Wrench](docs/index.md#wrench) | Turn a nut; re-engage for a second turn |
 
 ## Docs and license
 
